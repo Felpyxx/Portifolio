@@ -1,3 +1,11 @@
+/* CONTROLE DO MENU MOBILE HAMBURGUER */
+function toggleMenu() {
+  const navLinks = document.getElementById('navLinks');
+  if (window.innerWidth < 768) {
+    navLinks.classList.toggle('active');
+  }
+}
+
 /* FUNDO PARTICULADO INTERATIVO ROXO */
 (() => {
   const cv = document.getElementById('cv');
@@ -10,13 +18,13 @@
   };
   
   const init = () => {
-    const count = window.innerWidth < 768 ? 45 : 100; 
+    const count = window.innerWidth < 768 ? 40 : 95; 
     pts = Array.from({ length: count }, () => ({
       x: Math.random() * W,
       y: Math.random() * H,
-      r: Math.random() * 2 + 1.2, 
-      vx: (Math.random() - .5) * .25,
-      vy: (Math.random() - .5) * .35,
+      r: Math.random() * 2 + 1.1, 
+      vx: (Math.random() - .5) * .22,
+      vy: (Math.random() - .5) * .32,
       a: Math.random() * 0.4 + 0.55
     }));
   };

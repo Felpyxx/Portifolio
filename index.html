@@ -14,13 +14,14 @@
 
   <nav>
     <div class="logo">F&M</div>
-    <ul class="nav-links">
-      <li><a href="#hero">Início</a></li>
-      <li><a href="#sobre-mim">Sobre Mim</a></li>
-      <li><a href="#habilidades">Habilidades</a></li>
-      <li><a href="#servicos">Serviços</a></li>
-      <li><a href="#projetos">Projetos</a></li>
-      <li><a href="#contato">Contato</a></li>
+    <button class="menu-toggle" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" onclick="toggleMenu()">Início</a></li>
+      <li><a href="#sobre-mim" onclick="toggleMenu()">Sobre Mim</a></li>
+      <li><a href="#habilidades" onclick="toggleMenu()">Habilidades</a></li>
+      <li><a href="#servicos" onclick="toggleMenu()">Serviços</a></li>
+      <li><a href="#projetos" onclick="toggleMenu()">Projetos</a></li>
+      <li><a href="#contato" onclick="toggleMenu()">Contato</a></li>
     </ul>
   </nav>
 
@@ -179,7 +180,7 @@
       
       <div class="ct-inner">
         <div class="ct-left">
-          <p class="ssub text-center" style="margin-bottom: 1.5rem; margin-inline: auto;">Tem um projeto em mente ou quer bater um papo sobre tecnologia? Estou disponível para novas oportunidades.</p>
+          <p class="ssub" style="margin-bottom: 1.5rem;">Tem um projeto em mente ou quer bater um papo sobre tecnologia? Estou disponível para novas oportunidades.</p>
           <div class="ct-links">
             <a href="https://github.com/Felpyxx/" target="_blank" class="ct-link">
               <div class="cl-ico">🐙</div>
@@ -196,7 +197,7 @@
             <div class="fg"><label>Nome</label><input type="text" placeholder="Seu nome" required></div>
             <div class="fg"><label>E-mail</label><input type="email" placeholder="seu@email.com" required></div>
             <div class="fg"><label>Mensagem</label><textarea placeholder="Conte sobre seu projeto..."></textarea></div>
-            <button type="submit" class="btn-p" style="align-self: center;">Enviar Mensagem →</button>
+            <button type="submit" class="btn-p">Enviar Mensagem →</button>
           </form>
         </div>
       </div>
