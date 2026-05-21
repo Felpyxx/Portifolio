@@ -193,10 +193,11 @@
           </div>
         </div>
         <div>
-          <form class="ct-form" onsubmit="hForm(event)">
-            <div class="fg"><label>Nome</label><input type="text" placeholder="Seu nome" required></div>
-            <div class="fg"><label>E-mail</label><input type="email" placeholder="seu@email.com" required></div>
-            <div class="fg"><label>Mensagem</label><textarea placeholder="Conte sobre seu projeto..."></textarea></div>
+          
+          <form class="ct-form" action="https://formspree.io/f/xlgvbbpd" method="POST">
+            <div class="fg"><label>Nome</label><input type="text" name="name" placeholder="Seu nome" required></div>
+            <div class="fg"><label>E-mail</label><input type="email" name="email" placeholder="seu@email.com" required></div>
+            <div class="fg"><label>Mensagem</label><textarea name="message" placeholder="Conte sobre seu projeto..."></textarea></div>
             <button type="submit" class="btn-p">Enviar Mensagem →</button>
           </form>
         </div>
